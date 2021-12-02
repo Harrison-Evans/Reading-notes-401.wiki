@@ -54,3 +54,4 @@ In turn, WAF administrators can benefit from pen testing data. After a test is c
 Finally, pen testing satisfies some of the compliance requirements for security auditing procedures, including PCI DSS and SOC 2. Certain standards, such as PCI-DSS 6.6, can be satisfied only through the use of a certified WAF. Doing so, however, doesn’t make pen testing any less useful due to its aforementioned benefits and ability to improve on WAF configurations.
  
  
+https://docs.google.com/document/d/1n8MYFJN7CJ_ageqVOsKeMuCDGii2Q-EHRukjmLGDDA8/edit?usp=sharing 
